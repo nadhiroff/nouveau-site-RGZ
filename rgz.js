@@ -55,7 +55,7 @@
         ['.contact-grid > div', ''],
         ['#map', 'zoom'],
         ['.services > .service', ''],
-        ['.tabs, .plans, .devis', ''],
+        ['.tabs, .plans:not([hidden]), .devis', ''],   // panneaux cachés : animés par le CSS des onglets
         ['.steps > li', ''],
         ['.faq > details', ''],
         ['.foot-grid > div', '']

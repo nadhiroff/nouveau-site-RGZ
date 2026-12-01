@@ -290,6 +290,8 @@ a.c-item[href^="https://wa.me"]:hover .ic{background:#1E7F4F;color:var(--white)}
 .chosen button{background:none;border:0;color:var(--blue);font:700 .9rem var(--body);text-decoration:underline;cursor:pointer}
 .done{display:none;background:var(--lime-soft);border-left:4px solid var(--lime);padding:.9rem 1rem;border-radius:8px;margin-top:1rem;font-size:.97rem}
 .check.flash{animation:flash 1s ease}
+.hero .wrap > .check.ready{animation:none}
+.hero .wrap > .check.ready.flash{animation:flash 1s ease}
 @keyframes flash{0%{box-shadow:0 0 0 0 rgba(141,194,31,.9)}100%{box-shadow:0 0 0 18px rgba(141,194,31,0),0 18px 40px rgba(5,15,35,.35)}}
 @media (max-width:520px){.row2{grid-template-columns:1fr}}
 
@@ -479,6 +481,7 @@ details p{color:var(--slate);margin:.75rem 0 0}
 [role="tabpanel"]:not([hidden]) .plan:nth-child(3){animation-delay:.14s}
 [role="tabpanel"]:not([hidden]) .plan:nth-child(4){animation-delay:.21s}
 [role="tabpanel"]:not([hidden]) .plan:nth-child(5){animation-delay:.28s}
+[role="tabpanel"]:not([hidden]) .plan:nth-child(6){animation-delay:.35s}
 .tab{transition:background .25s,color .25s,transform .2s}
 .tab:hover{transform:translateY(-2px)}
 

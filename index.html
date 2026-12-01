@@ -36,29 +36,8 @@
   ]
 }
 </script>
-<script>
-/* Écran de chargement : seulement à la première ouverture du site dans l'onglet.
-   Ensuite (changement de page, actualisation), la page s'affiche directement. */
-(function(){
-  var vu = false;
-  try { vu = sessionStorage.getItem("rgz-preloader") === "1"; } catch (e) {}
-  var html = document.documentElement;
-  if (vu) { html.classList.add("no-preloader"); return; }
-  html.classList.add("is-loading");
-  setTimeout(function(){ html.classList.remove("is-loading"); }, 4500);
-})();
-</script>
 </head>
 <body>
-<div class="preloader" aria-hidden="true">
-  <div class="loader">
-    <div class="loader-circle"></div>
-    <div class="loader-circle"></div>
-    <div class="loader-circle"></div>
-    <div class="loader-circle"></div>
-    <span class="loader-name">RGZ SARL</span>
-  </div>
-</div>
 <a class="skip" href="#apropos">Aller au contenu</a>
 
 <header class="top">

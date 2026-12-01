@@ -521,21 +521,3 @@ summary:hover{color:var(--red)}
   .steps{gap:2.5rem}
 }
 
-/* =====================================================================
-   ÉCRAN DE CHARGEMENT (repris de l'ancien site, aux couleurs RGZ / Celtiis)
-   Se retire au chargement (rgz.js) ; filet de sécurité CSS après 4 s.
-   ===================================================================== */
-.preloader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--paper);transition:opacity .5s ease,visibility .5s;animation:pre-out .5s 4s forwards}
-.preloader.hide{opacity:0;visibility:hidden}
-.no-preloader .preloader{display:none}
-@keyframes pre-out{to{opacity:0;visibility:hidden}}
-.loader{position:relative;width:96px;height:96px}
-.loader-circle{position:absolute;inset:0;border:7px solid transparent;border-radius:50%;animation:rotate 2s linear infinite;border-top-color:var(--red)}
-.loader-circle:nth-child(2){inset:15%;animation-delay:.5s;animation-direction:reverse;border-top-color:var(--blue)}
-.loader-circle:nth-child(3){inset:28%;animation-delay:1s;border-top-color:var(--lime)}
-.loader-circle:nth-child(4){inset:39%;animation-delay:1.5s;animation-direction:reverse;border-top-color:var(--red-dark)}
-.loader-name{position:absolute;top:calc(100% + 1rem);left:50%;transform:translateX(-50%);white-space:nowrap;font:800 .95rem var(--display);letter-spacing:.12em;color:var(--ink);animation:blink 1.4s ease-in-out infinite}
-@keyframes rotate{to{transform:rotate(360deg)}}
-@keyframes blink{50%{opacity:.35}}
-/* Pendant le chargement, l'animation d'entrée de l'accueil attend */
-.is-loading .hero *{animation-play-state:paused!important}

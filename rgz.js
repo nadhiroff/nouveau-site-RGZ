@@ -23,17 +23,6 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
 
-    /* ---------- Écran de chargement ---------- */
-    var preloader = document.querySelector('.preloader');
-    function hidePreloader() {
-        if (preloader) preloader.classList.add('hide');
-        root.classList.remove('is-loading');
-        try { sessionStorage.setItem('rgz-preloader', '1'); } catch (e) {}
-    }
-    if (document.readyState === 'complete') setTimeout(hidePreloader, 400);
-    else window.addEventListener('load', function () { setTimeout(hidePreloader, 400); });
-    setTimeout(hidePreloader, 3500);   // si une image ou un CDN traîne
-
     if (!('IntersectionObserver' in window)) return;
 
     /* ---------- Apparition au défilement ----------

@@ -527,6 +527,7 @@ summary:hover{color:var(--red)}
    ===================================================================== */
 .preloader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:var(--paper);transition:opacity .5s ease,visibility .5s;animation:pre-out .5s 4s forwards}
 .preloader.hide{opacity:0;visibility:hidden}
+.no-preloader .preloader{display:none}
 @keyframes pre-out{to{opacity:0;visibility:hidden}}
 .loader{position:relative;width:96px;height:96px}
 .loader-circle{position:absolute;inset:0;border:7px solid transparent;border-radius:50%;animation:rotate 2s linear infinite;border-top-color:var(--red)}

@@ -18,9 +18,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="rgz.css">
 <script>
-/* Écran de chargement : l'accueil attend qu'il disparaisse (sécurité : 4,5 s maximum) */
-document.documentElement.classList.add("is-loading");
-setTimeout(function(){ document.documentElement.classList.remove("is-loading"); }, 4500);
+/* Écran de chargement : seulement à la première ouverture du site dans l'onglet.
+   Ensuite (changement de page, actualisation), la page s'affiche directement. */
+(function(){
+  var vu = false;
+  try { vu = sessionStorage.getItem("rgz-preloader") === "1"; } catch (e) {}
+  var html = document.documentElement;
+  if (vu) { html.classList.add("no-preloader"); return; }
+  html.classList.add("is-loading");
+  setTimeout(function(){ html.classList.remove("is-loading"); }, 4500);
+})();
 </script>
 </head>
 <body>

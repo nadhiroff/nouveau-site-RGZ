@@ -28,6 +28,7 @@
     function hidePreloader() {
         if (preloader) preloader.classList.add('hide');
         root.classList.remove('is-loading');
+        try { sessionStorage.setItem('rgz-preloader', '1'); } catch (e) {}
     }
     if (document.readyState === 'complete') setTimeout(hidePreloader, 400);
     else window.addEventListener('load', function () { setTimeout(hidePreloader, 400); });

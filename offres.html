@@ -149,11 +149,11 @@ setTimeout(function(){ document.documentElement.classList.remove("is-loading"); 
     <div class="services">
       <article class="service">
         <img src="fibre-optique.jpg" alt="" width="400" height="200" loading="lazy">
-        <div><h3>Fibre Maison</h3><p>La fibre Celtiis pour votre foyer, en 50 ou 100 Mbps, avec appels gratuits vers les fixes et 1 mobile Celtiis.</p><a href="#offres-grille" data-open-tab="t-maison">Voir les offres →</a></div>
+        <div><h3>Fibre Maison</h3><p>La fibre Celtiis pour votre foyer, en 50 ou 100 Mbps, avec appels illimités vers les fixes et des appels gratuits vers des mobiles Celtiis.</p><a href="#offres-grille" data-open-tab="t-maison">Voir les offres →</a></div>
       </article>
       <article class="service">
         <img src="solution.avif" alt="" width="400" height="200" loading="lazy">
-        <div><h3>Fibre Entreprise</h3><p>De 25 à 200 Mbps, avec téléphonie fixe et connexion de secours, ou un devis pour un besoin plus important.</p><a href="#offres-grille" data-open-tab="t-pro">Voir les offres →</a></div>
+        <div><h3>Fibre Entreprise</h3><p>De 50 à 250 Mbps à partir de 16 900 FCFA, avec téléphonie fixe, ou une ligne dédiée sur devis.</p><a href="#offres-grille" data-open-tab="t-pro">Voir les offres →</a></div>
       </article>
       <article class="service">
         <img src="5G.jpg" alt="" width="400" height="200" loading="lazy">
@@ -178,30 +178,40 @@ setTimeout(function(){ document.documentElement.classList.remove("is-loading"); 
       </div>
       <div class="plan">
         <div class="speed">100 Mbps<small>Home 100</small></div>
-        <div><h3>Confort</h3><ul><li>Appels gratuits vers les fixes et 1 mobile Celtiis</li><li>Débit montant jusqu'à 10 Mbps</li></ul></div>
+        <div><h3>Confort</h3><ul><li>Appels gratuits vers les fixes et 2 mobiles Celtiis</li><li>Débit montant jusqu'à 10 Mbps</li></ul></div>
         <div class="price"><div><strong>24 900 FCFA</strong><span>par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Maison Confort 100 Mbps" data-usage="maison">Choisir</a></div>
       </div>
     </div>
 
     <div class="plans" role="tabpanel" id="p-pro" aria-labelledby="t-pro" hidden>
       <div class="plan">
-        <div class="speed">Startup<small>Petites structures</small></div>
-        <div><h3>Startup</h3><ul><li>Un poste téléphonique fixe</li><li>Forfait appels de 2 500 FCFA et appels illimités vers un mobile</li></ul></div>
-        <div class="price"><div><strong>24 900 FCFA</strong><span>par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Pro Startup" data-usage="entreprise">Choisir</a></div>
+        <div class="speed">50 Mbps<small>Fibre Pro</small></div>
+        <div><h3>Fibre Pro</h3><ul><li>Ligne fixe, appels illimités vers les fixes Celtiis</li><li>1 numéro favori gratuit, bonus mobile 2 500 F et 2 Go</li></ul></div>
+        <div class="price"><div><strong>16 900 FCFA</strong><span>TTC par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Fibre Pro 50 Mbps" data-usage="entreprise">Choisir</a></div>
       </div>
       <div class="plan pick">
-        <div class="speed">Business<small>PME</small></div>
-        <div><h3>Business</h3><ul><li>Forfait appels de 10 000 FCFA, illimité vers les fixes Celtiis et 2 mobiles</li><li>Pocket 4G avec 5 Go en secours si la ligne coupe</li></ul></div>
-        <div class="price"><div><strong>69 900 FCFA</strong><span>par mois</span></div><a class="btn btn-red" href="#eligibilite" data-offre="Pro Business" data-usage="entreprise">Choisir</a></div>
+        <div class="speed">100 Mbps<small>Fibre Pro Max</small></div>
+        <div><h3>Fibre Pro Max <span class="tag">Le plus demandé</span></h3><ul><li>Téléphone fixe et forfait appels de 5 000 FCFA</li><li>Numéro favori gratuit, bonus mobile 2 500 F et 2 Go</li></ul></div>
+        <div class="price"><div><strong>24 900 FCFA</strong><span>TTC par mois</span></div><a class="btn btn-red" href="#eligibilite" data-offre="Fibre Pro Max 100 Mbps" data-usage="entreprise">Choisir</a></div>
       </div>
       <div class="plan">
-        <div class="speed">Business+<small>Équipes plus grandes</small></div>
-        <div><h3>Business+</h3><ul><li>Forfait appels de 15 000 FCFA, illimité vers les fixes Celtiis et 3 mobiles</li><li>Pocket 4G avec 10 Go en secours</li></ul></div>
-        <div class="price"><div><strong>99 900 FCFA</strong><span>par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Pro Business+" data-usage="entreprise">Choisir</a></div>
+        <div class="speed">150 Mbps<small>Fibre Pro Méga</small></div>
+        <div><h3>Fibre Pro Méga</h3><ul><li>Téléphone fixe offert, forfait appels de 10 000 FCFA</li><li>Numéro favori gratuit, bonus mobile 2 500 F et 2 Go</li></ul></div>
+        <div class="price"><div><strong>39 900 FCFA</strong><span>TTC par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Fibre Pro Méga 150 Mbps" data-usage="entreprise">Choisir</a></div>
       </div>
       <div class="plan">
-        <div class="speed">Sur devis<small>Fibre Pro, Office, lignes dédiées</small></div>
-        <div><h3>Besoins spécifiques</h3><ul><li>Fibre Pro de 25 à 80 Mbps, Office jusqu'à 200 Mbps</li><li>Un commercial passe voir vos locaux avant de chiffrer</li></ul></div>
+        <div class="speed">200 Mbps<small>Fibre Office Max</small></div>
+        <div><h3>Fibre Office Max</h3><ul><li>Téléphone fixe offert, forfait appels de 20 000 FCFA</li><li>Numéro favori gratuit, bonus mobile 2 500 F et 5 Go</li></ul></div>
+        <div class="price"><div><strong>69 900 FCFA</strong><span>TTC par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Fibre Office Max 200 Mbps" data-usage="entreprise">Choisir</a></div>
+      </div>
+      <div class="plan">
+        <div class="speed">250 Mbps<small>Fibre Office Méga</small></div>
+        <div><h3>Fibre Office Méga</h3><ul><li>Téléphone fixe offert, forfait appels de 25 000 FCFA</li><li>Numéro favori gratuit, bonus mobile 2 500 F et 5 Go</li></ul></div>
+        <div class="price"><div><strong>99 900 FCFA</strong><span>TTC par mois</span></div><a class="btn btn-ghost" href="#eligibilite" data-offre="Fibre Office Méga 250 Mbps" data-usage="entreprise">Choisir</a></div>
+      </div>
+      <div class="plan">
+        <div class="speed">Sur devis<small>Business Internet</small></div>
+        <div><h3>Ligne fibre dédiée</h3><ul><li>Lien dédié, IP fixes, intervention garantie sous 24 h</li><li>Un commercial passe voir vos locaux avant de chiffrer</li></ul></div>
         <div class="price"><a class="btn btn-ghost" href="#eligibilite" data-offre="Devis entreprise" data-usage="entreprise">Demander un devis</a></div>
       </div>
     </div>
